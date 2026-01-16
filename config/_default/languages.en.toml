@@ -1,0 +1,26 @@
+languageCode = "en"
+languageName = "English"
+weight = 2
+disabled = false
+title = "Blowfish"
+
+[params]
+  displayName = "English"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2006-01-02"
+  description = "China Travel Guide by Vincent-Sha."
+
+[params.author]
+  name = "Vincent-Sha"
+  email = "vincentshajing@gmail.com"
+  image = "img/avatar-1.png"
+  headline = "China Travel Guide"
+  bio = "Vincent-Sha"
+  links = [
+     { x-twitter = "https://x.com/@vincentshaj" },
+     { github = "https:/github.com/vincent-sha" },
+     { youtube = "https://www.youtube.com/@vincentsha4819" },
+     { facebook = "https://www.facebook.com/vincent.sha.948" },
+     { reddit = "https://www.reddit.com/user/vincent-s" }
+   ]
